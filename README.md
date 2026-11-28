@@ -35,10 +35,24 @@ GraphRAG · Knowledge Graph · Data Engineering
 **[GraphQL Project](https://github.com/lluna93/graphQL_project)** · Full-stack GraphQL API  
 **bebereado** · Personalized content recommendation
 
-### Little footprints
+
+### 👾 Little footprints
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/BBA4DA/lluna93" alt="GitHub contribution chart" width="95%" />
-  <br />
-  <img src="assets/garden.png" alt="Little steps make big things" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/lluna93/lluna93/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/lluna93/lluna93/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph"
+    src="https://raw.githubusercontent.com/lluna93/lluna93/output/pacman-contribution-graph.svg"
+    width="100%">
+</picture>
+
+<br/>
+
+*Little steps make big things! ♡*
+
 </div>
+
