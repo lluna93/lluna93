@@ -325,14 +325,9 @@
 
 <br/>
 
+
 <!-- FOOTER -->
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=1&pause=100000&color=A17AC6&center=true&vCenter=true&width=500&height=40&lines=Little+steps+make+big+things+%E2%99%A1" alt="Little steps make big things" />
-
-<img src="./assets/garden.png" width="100%" alt="Pixel art garden" />
-
-<sub>made with curiosity & a little bit of magic ♡</sub>
-
+  <img src="./assets/garden.png" width="100%" alt="Little steps make big things" />
 </div>
